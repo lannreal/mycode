@@ -1,11 +1,11 @@
 <h1 align="center">
-  <a href="https://github.com/LannCodex">
+  <a href="https://github.com/lannreal">
     <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=35&pause=1000&color=E60023&center=true&vCenter=true&width=800&lines=Pinterest+Downloader+%26+Search+API;Direct+CDN+Download+URL;Bypass+Anti-Bot+Protection;Pure+JS+Scraper+%26+REST+API" alt="Typing SVG" />
   </a>
 </h1>
 
 <p align="center">
-  <a href="https://github.com/LannCodex">
+  <a href="https://github.com/lannreal">
     <img src="https://img.shields.io/badge/Made%20by-Lann-E60023?style=for-the-badge&logo=github&logoColor=white" alt="Made by Lann">
   </a>
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
@@ -159,6 +159,6 @@ curl "http://localhost:3000/api/download?url=https://pin.it/xxx"
 ---
 
 <p align="center">
-  <b>Developed by <a href="https://github.com/LannCodex">Lann</a></b>
+  <b>Developed by <a href="https://github.com/lannreal">Lann</a></b>
 </p>
 
